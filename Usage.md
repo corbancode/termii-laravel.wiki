@@ -3,6 +3,8 @@ You either use this package's facade `Corbancode\TermiiLaravel\Facades\Termii` o
 Available methods for use are:
 ```php
 
+use Corbancode\TermiiLaravel\Facades\Termii;
+
 /**
  * Retrieve the status of all registered sender ID.
  *
