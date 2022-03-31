@@ -8,5 +8,3 @@ This package makes it easy to integrate with [Termii's API](https://developers.t
     - [Available methods](usage#available-methods)
     - [Notifications Channel](usage#notifications-channel)
 - [Changelog](#changelog)
-- [Contributing](#contributing)
-- [Credits](#credits)
