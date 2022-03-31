@@ -3,10 +3,10 @@ This package makes it easy to integrate with [Termii's API](https://developers.t
 
 ## Contents
 - [Installation](installation)
-- [Configuration](#configuration)
-- [Usage](#usage)
-    - [Available methods](#available-methods)
-    - [Notifications Channel](#notifications-channel)
+- [Configuration](configuration)
+- [Usage](usage)
+    - [Available methods](usage#available-methods)
+    - [Notifications Channel](usage#notifications-channel)
 - [Changelog](#changelog)
 - [Security](#security)
 - [Contributing](#contributing)
