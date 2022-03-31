@@ -1,4 +1,4 @@
-# Termii Laravel
+# Welcome to Termii Laravel wiki.
 This package makes it easy to integrate with [Termii's API](https://developers.termii.com/) with Laravel.
 
 ## Contents
