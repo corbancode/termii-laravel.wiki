@@ -20,7 +20,7 @@ Termii::fetchSenderId();
  *
  * @return array
  */
-Termii::requestSenderId(string $senderId, string $useCase, string $company);
+Termii::requestSenderId($senderId, $useCase, $company);
 
 /**
  * Send a message
@@ -32,7 +32,7 @@ Termii::requestSenderId(string $senderId, string $useCase, string $company);
  *
  * @return array
  */
-Termii::sendMessage(string $to, string $from, string $sms, string $channel = "generic", ?array $media = null);
+Termii::sendMessage($to, $from, $sms, $channel = "generic", $media = null);
 
 /**
  * Send bulk message
@@ -43,7 +43,7 @@ Termii::sendMessage(string $to, string $from, string $sms, string $channel = "ge
  *
  * @return array
  */
-Termii::sendBulkMessage(string $to, string $from, string $sms, string $channel = "generic");
+Termii::sendBulkMessage($to, $from, $sms, $channel = "generic");
 
 /**
  * Send number message
@@ -54,7 +54,7 @@ Termii::sendBulkMessage(string $to, string $from, string $sms, string $channel =
  *
  * @return array
  */
-Termii::sendNumberMessage(string $to, string $sms);
+Termii::sendNumberMessage($to, $sms);
 
 /**
  * Device Template
@@ -67,7 +67,80 @@ Termii::sendNumberMessage(string $to, string $sms);
  *
  * @return array
  */
-Termii::deviceTemplate(string $phoneNumber, string $deviceId, string $templateId, array $data)
+Termii::deviceTemplate($phoneNumber, $deviceId, $templateId, $data);
+
+ /**
+  * Trigger one-time-passwords (OTP) across any available messaging channel.
+  * @param array $data
+  *
+  * @return array
+  */
+Termii::sendToken($data);
+
+/**
+ * Trigger one-time-passwords (OTP) through the voice channel to a phone number.
+ * @param array $data
+ *
+ * @return array
+ */
+Termii::voiceToken($data);
+
+/**
+ * Send messages through voice channel to a phone number.
+ * @param string $phoneNumber
+ * @param string $code
+ *
+ * @return array
+ */
+Termii::voiceCall($phoneNumber, $code);
+
+/**
+ * Checks tokens sent to customers and returns a response confirming the status of the token.
+ * @param string $pinId
+ * @param string $pin
+ *
+ * @return array
+ */
+Termii::verifyToken($pinId, $pin);
+
+/**
+ * This API returns OTP codes in JSON format which can be used within any web or mobile app.
+ * @param array $data
+ *
+ * @return array
+ */
+Termii::inAppToken($data)
+
+/**
+ * Returns your total balance and balance information from your wallet, such as currency.
+ *
+ * @return array
+ */
+Termii::getBalance();
+
+/**
+ * Verify phone numbers and automatically detect their status as well as current network
+ * @param $phoneNumber
+ *
+ * @return array
+ */
+public function search($phoneNumber);
+
+/**
+ * Detect if a number is fake or has ported to a new network.
+ * @param $countryCode
+ * @param $phoneNumber
+ *
+ * @return array
+ */
+Termii::status($countryCode, $phoneNumber)
+
+/**
+ * Returns reports for messages sent across the sms, voice & whatsapp channels.
+ *
+ * @return array
+ */
+Termii::history()
 
 ```
 
