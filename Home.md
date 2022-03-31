@@ -2,7 +2,7 @@
 This package makes it easy to integrate with [Termii's API](https://developers.termii.com/) with Laravel.
 
 ## Contents
-- [Installation](#installation)
+- [Installation](installation)
 - [Configuration](#configuration)
 - [Usage](#usage)
     - [Available methods](#available-methods)
