@@ -1,4 +1,3 @@
-## Usage
 ### Available Methods
 ### Notifications Channel
 You can also use Termii channel in your `via()` method inside the notification:
