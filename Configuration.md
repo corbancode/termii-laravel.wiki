@@ -1,5 +1,3 @@
-## Configuration
-
 ### For versions >= 6
 
 You can publish TermiiLaravel's config file into your project by running:
