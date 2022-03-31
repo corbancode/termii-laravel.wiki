@@ -1,4 +1,74 @@
 ### Available Methods
+You either use this package's facade `Corbancode\TermiiLaravel\Facades\Termii` or helper function `termii()` to access the available methods.
+Available methods for use are:
+```php
+
+/**
+ * Retrieve the status of all registered sender ID.
+ *
+ * @return array
+ */
+Termii::fetchSenderId();
+
+/**
+ * Request registration of Sender ID
+ * @param string $senderId
+ * @param string $useCase
+ * @param string $company
+ *
+ * @return array
+ */
+Termii::requestSenderId(string $senderId, string $useCase, string $company);
+
+/**
+ * Send a message
+ * @param string $to
+ * @param string $from
+ * @param string $sms
+ * @param string $channel
+ * @param string|null $media
+ *
+ * @return array
+ */
+Termii::sendMessage(string $to, string $from, string $sms, string $channel = "generic", ?array $media = null);
+
+/**
+ * Send bulk message
+ * @param string $to
+ * @param string $from
+ * @param string $sms
+ * @param string $channel
+ *
+ * @return array
+ */
+Termii::sendBulkMessage(string $to, string $from, string $sms, string $channel = "generic");
+
+/**
+ * Send number message
+ * This API allows businesses send messages to customers using
+ * Termii's auto-generated messaging numbers that adapt to customers location.
+ * @param string $to
+ * @param string $sms
+ *
+ * @return array
+ */
+Termii::sendNumberMessage(string $to, string $sms);
+
+/**
+ * Device Template
+ * Templates API helps businesses set a template for the one-time-passwords (pins) sent
+ * to their customers via whatsapp or sms.
+ * @param string $phoneNumber
+ * @param string $deviceId
+ * @param string $templateId
+ * @param array $data
+ *
+ * @return array
+ */
+Termii::deviceTemplate(string $phoneNumber, string $deviceId, string $templateId, array $data)
+
+```
+
 ### Notifications Channel
 You can also use Termii channel in your `via()` method inside the notification:
 
