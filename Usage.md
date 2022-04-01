@@ -156,7 +156,7 @@ class UserPhoneVerification extends Notification
 {
     public function via($notifiable)
     {
-        return [TermiiChannel::class];
+        return ['termii'];
     }
 
     public function toTermii($notifiable)
